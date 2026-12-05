@@ -1,0 +1,15 @@
+{
+  "name": "xraight-profile-readme",
+  "version": "1.0.0",
+  "description": "Brutalist Synthwave GitHub Profile README SVG generator synchronized with butzmann.dev",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "generate": "node src/generate.mjs",
+    "verify": "node src/verify.mjs",
+    "build": "node src/generate.mjs && node src/verify.mjs"
+  }
+}

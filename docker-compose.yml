@@ -1,0 +1,9 @@
+services:
+  readme-generator:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    working_dir: /app
+    volumes:
+      - .:/app
+    command: ["sh", "-c", "node src/generate.mjs && node src/verify.mjs"]
