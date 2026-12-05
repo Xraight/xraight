@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" role="img" aria-label="Visit butzmann.dev portfolio footer">
+  <title>Visit butzmann.dev portfolio footer</title>
+  <desc>Portfolio CTA linking to https://butzmann.dev. Contact: sergio.butzmann.mtz@gmail.com.</desc>
+  <defs>
+    <linearGradient id="footerSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d152b"/>
+      <stop offset="48%" stop-color="#251338"/>
+      <stop offset="50%" stop-color="#4e1948"/>
+      <stop offset="100%" stop-color="#110c1c"/>
+    </linearGradient>
+    <linearGradient id="horizonGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d28d9"/>
+      <stop offset="35%" stop-color="#c81e5a"/>
+      <stop offset="65%" stop-color="#c96a00"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <clipPath id="footerClip">
+      <rect x="1" y="1" width="958" height="148"/>
+    </clipPath>
+  </defs>
+  <style>
+    .display { font-family: 'Arial Black', 'Impact', 'Franklin Gothic Heavy', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <rect x="0.5" y="0.5" width="959" height="149" fill="url(#footerSky)" stroke="#d6ccd8" stroke-width="1"/>
+
+  <!-- Horizon glow line + OutRun grid -->
+  <rect x="1" y="72" width="958" height="4" fill="url(#horizonGlow)" opacity="0.9"/>
+  <g clip-path="url(#footerClip)">
+    <line x1="1" y1="74" x2="959" y2="74" stroke="#c81e5a" stroke-width="0.9" opacity="0.58"/>
+    <line x1="1" y1="82" x2="959" y2="82" stroke="#c81e5a" stroke-width="0.9" opacity="0.58"/>
+    <line x1="1" y1="92" x2="959" y2="92" stroke="#c81e5a" stroke-width="0.9" opacity="0.58"/>
+    <line x1="1" y1="104" x2="959" y2="104" stroke="#c81e5a" stroke-width="0.9" opacity="0.58"/>
+    <line x1="1" y1="120" x2="959" y2="120" stroke="#c81e5a" stroke-width="0.9" opacity="0.58"/>
+    <line x1="1" y1="140" x2="959" y2="140" stroke="#c81e5a" stroke-width="0.9" opacity="0.58"/>
+    <line x1="48" y1="74" x2="-735" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="96" y1="74" x2="-600" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="144" y1="74" x2="-465" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="192" y1="74" x2="-330" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="240" y1="74" x2="-195" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="288" y1="74" x2="-60" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="336" y1="74" x2="75" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="384" y1="74" x2="210" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="432" y1="74" x2="345" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="480" y1="74" x2="480" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="528" y1="74" x2="615" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="576" y1="74" x2="750" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="624" y1="74" x2="885" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="672" y1="74" x2="1020" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="720" y1="74" x2="1155" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="768" y1="74" x2="1290" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="816" y1="74" x2="1425" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="864" y1="74" x2="1560" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+    <line x1="912" y1="74" x2="1695" y2="149" stroke="#c81e5a" stroke-width="0.9" opacity="0.52"/>
+  </g>
+
+  <!-- Top telemetry row -->
+  <text x="24" y="26" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#0f766e">TRANSMISSION END // @XRAIGHT</text>
+  <text x="936" y="26" text-anchor="end" class="mono" font-size="10" letter-spacing="1.2" fill="#c96a00">SYNCED LIVE WITH BUTZMANN.DEV</text>
+
+  <!-- Central CTA plaque -->
+  <rect x="315" y="42" width="330" height="58" fill="#141316" stroke="#c81e5a" stroke-width="2"/>
+  <rect x="321" y="48" width="318" height="46" fill="none" stroke="#c96a00" stroke-width="0.8" opacity="0.7"/>
+  <text x="480" y="70" text-anchor="middle" class="display" font-size="22" font-weight="900" letter-spacing="2.4" fill="#ece6da">BUTZMANN.DEV</text>
+  <text x="480" y="86" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#c81e5a">OPEN FULL INTERACTIVE PORTFOLIO -&gt;</text>
+
+  <!-- Bottom contact telemetry bar -->
+  <rect x="1" y="120" width="958" height="29" fill="#0d0b14" fill-opacity="0.88"/>
+  <line x1="1" y1="120" x2="959" y2="120" stroke="#b9acbd" stroke-width="1"/>
+  <text x="24" y="138.5" class="mono" font-size="10" letter-spacing="0.9" fill="#ece6da">MAIL: sergio.butzmann.mtz@gmail.com</text>
+  <text x="480" y="138.5" text-anchor="middle" class="mono" font-size="10" letter-spacing="1.1" fill="#0f766e">GITHUB · LINKEDIN · X</text>
+  <text x="936" y="138.5" text-anchor="end" class="mono" font-size="10" letter-spacing="1.0" fill="#c96a00">MONTERREY, N.L.</text>
+</svg>

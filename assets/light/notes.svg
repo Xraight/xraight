@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="220" viewBox="0 0 960 220" role="img" aria-label="Field notes and OutRun suncard">
+  <title>Field notes and OutRun suncard</title>
+  <desc>Base: Monterrey, N.L.. Career: Ingeniería en Inteligencia Artificial (FIME…. Languages: Español (Nativo) · Inglés.</desc>
+  <defs>
+    <linearGradient id="pastelPaper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f7dbe8"/>
+      <stop offset="52%" stop-color="#e4d4f6"/>
+      <stop offset="100%" stop-color="#c9e7ef"/>
+    </linearGradient>
+    <linearGradient id="outrunSun" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffb347"/>
+      <stop offset="52%" stop-color="#ff5c8a"/>
+      <stop offset="100%" stop-color="#8b46ff"/>
+    </linearGradient>
+    <linearGradient id="sunSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f0a1a"/>
+      <stop offset="68%" stop-color="#1d152b"/>
+      <stop offset="100%" stop-color="#3a1746"/>
+    </linearGradient>
+    <clipPath id="suncardClip">
+      <rect x="625" y="1" width="334" height="218"/>
+    </clipPath>
+  </defs>
+  <style>
+    .display { font-family: 'Arial Black', 'Impact', 'Franklin Gothic Heavy', 'Helvetica Neue', Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <!-- Left 65%: Pastel editorial paper card -->
+  <rect x="0.5" y="0.5" width="623" height="219" fill="url(#pastelPaper)" stroke="#d6ccd8" stroke-width="1"/>
+  <rect x="26" y="20" width="128" height="20" fill="#1a1719"/>
+  <text x="36" y="33.5" class="mono" font-size="10" font-weight="700" letter-spacing="1.4" fill="#f7dbe8">FIELD NOTES // 01</text>
+  <text x="600" y="33.5" text-anchor="end" class="mono" font-size="10" font-weight="700" letter-spacing="1.1" fill="#4d4654">ARCHIVO EDITORIAL</text>
+
+  <text x="26" y="74" class="sans" font-size="12.5" font-weight="600" fill="#1a1719">Portafolio de Proyectos · Entusiasta del Branding y Universo Visual.</text>
+  <text x="26" y="92" class="sans" font-size="12.5" font-weight="600" fill="#1a1719">Construyendo infraestructura resiliente, pipelines RAG y sistemas visuale…</text>
+  <line x1="26" y1="114" x2="298" y2="114" stroke="#bbaec4" stroke-width="1"/>
+  <text x="26" y="128" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#4d4654">BASE</text>
+  <text x="26" y="146" class="mono" font-size="11.5" font-weight="700" fill="#1a1719">Monterrey, N.L.</text>
+  <line x1="326" y1="114" x2="598" y2="114" stroke="#bbaec4" stroke-width="1"/>
+  <text x="326" y="128" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#4d4654">CARRERA</text>
+  <text x="326" y="146" class="mono" font-size="11.5" font-weight="700" fill="#1a1719">Ingeniería en Inteligencia Artificial (FIME…</text>
+  <line x1="26" y1="162" x2="298" y2="162" stroke="#bbaec4" stroke-width="1"/>
+  <text x="26" y="176" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#4d4654">IDIOMAS</text>
+  <text x="26" y="194" class="mono" font-size="11.5" font-weight="700" fill="#1a1719">Español (Nativo) · Inglés</text>
+  <line x1="326" y1="162" x2="598" y2="162" stroke="#bbaec4" stroke-width="1"/>
+  <text x="326" y="176" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#4d4654">EDICIÓN</text>
+  <text x="326" y="194" class="mono" font-size="11.5" font-weight="700" fill="#1a1719">AI &amp; ML Engineer · Estudiante activo</text>
+
+  <!-- Right 35%: OutRun Suncard -->
+  <rect x="624.5" y="0.5" width="335" height="219" fill="url(#sunSky)" stroke="#d6ccd8" stroke-width="1"/>
+
+  <!-- Striped synthwave sunset disc -->
+  <circle cx="792" cy="104" r="54" fill="url(#outrunSun)" clip-path="url(#suncardClip)"/>
+  <g clip-path="url(#suncardClip)">
+    <rect x="736" y="110" width="112" height="3" fill="#1d152b"/>
+    <rect x="736" y="119" width="112" height="4" fill="#1d152b"/>
+    <rect x="736" y="129" width="112" height="5" fill="#1d152b"/>
+    <rect x="736" y="140" width="112" height="6" fill="#1d152b"/>
+    <rect x="736" y="151" width="112" height="10" fill="#1d152b"/>
+  </g>
+
+  <!-- Horizon neon glow and grid -->
+  <line x1="625" y1="148" x2="959" y2="148" stroke="#c81e5a" stroke-width="2"/>
+  <g clip-path="url(#suncardClip)">
+    <line x1="625" y1="148" x2="959" y2="148" stroke="#c81e5a" stroke-width="0.9" opacity="0.72"/>
+    <line x1="625" y1="156" x2="959" y2="156" stroke="#c81e5a" stroke-width="0.9" opacity="0.72"/>
+    <line x1="625" y1="166" x2="959" y2="166" stroke="#c81e5a" stroke-width="0.9" opacity="0.72"/>
+    <line x1="625" y1="178" x2="959" y2="178" stroke="#c81e5a" stroke-width="0.9" opacity="0.72"/>
+    <line x1="625" y1="194" x2="959" y2="194" stroke="#c81e5a" stroke-width="0.9" opacity="0.72"/>
+    <line x1="625" y1="214" x2="959" y2="214" stroke="#c81e5a" stroke-width="0.9" opacity="0.72"/>
+    <line x1="672" y1="148" x2="452" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="696" y1="148" x2="520" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="720" y1="148" x2="588" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="744" y1="148" x2="656" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="768" y1="148" x2="724" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="792" y1="148" x2="792" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="816" y1="148" x2="860" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="840" y1="148" x2="928" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="864" y1="148" x2="996" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="888" y1="148" x2="1064" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+    <line x1="912" y1="148" x2="1132" y2="219" stroke="#c81e5a" stroke-width="0.9" opacity="0.62"/>
+  </g>
+
+  <!-- Suncard corner telemetry -->
+  <text x="640" y="26" class="mono" font-size="9.5" font-weight="700" letter-spacing="1.3" fill="#c96a00">OUTRUN // 84</text>
+  <text x="944" y="26" text-anchor="end" class="mono" font-size="9.5" letter-spacing="1.1" fill="#0f766e">SYNTH.FM</text>
+  <text x="640" y="206" class="mono" font-size="9.5" letter-spacing="1.1" fill="#ece6da">MONTERREY NIGHT DRIVE</text>
+</svg>

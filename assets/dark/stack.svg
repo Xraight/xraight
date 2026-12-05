@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-label="Technical Stack Bento Matrix">
+  <title>Technical Stack Bento Matrix</title>
+  <desc>4-column matrix showcasing 16 skills across IA &amp; Datos, Lenguajes &amp; Web, DevOps &amp; Cloud, and Bases de Datos.</desc>
+  <style>
+    .display { font-family: 'Arial Black', 'Impact', 'Franklin Gothic Heavy', 'Helvetica Neue', Arial, sans-serif; }
+    .sans { font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+  </style>
+  <!-- Outer container -->
+  <rect x="0.5" y="0.5" width="959" height="339" fill="#141316" stroke="#34303a" stroke-width="1"/>
+
+  <!-- Section header bar -->
+  <rect x="0.5" y="0.5" width="959" height="40" fill="#1b1920" stroke="#34303a" stroke-width="1"/>
+  <rect x="0" y="0" width="6" height="40" fill="#a45cff"/>
+  <text x="20" y="25" class="mono" font-size="11.5" font-weight="800" letter-spacing="1.5" fill="#ece6da">STACK &amp; TOOLING // BENTO MATRIX</text>
+  <text x="940" y="25" text-anchor="end" class="mono" font-size="10" letter-spacing="1.1" fill="#8d8693">16 MODULES · 4 DOMAINS</text>
+
+
+  <rect x="1" y="40.5" width="238" height="34" fill="#1b1920"/>
+  <rect x="16" y="54" width="6" height="6" fill="#ff5c8a"/>
+  <text x="28" y="61" class="mono" font-size="10.5" font-weight="800" letter-spacing="1.0" fill="#ece6da">IA &amp; DATOS</text>
+  <text x="224" y="61" text-anchor="end" class="mono" font-size="9.5" fill="#8d8693">01</text>
+  <line x1="0" y1="74" x2="240" y2="74" stroke="#34303a" stroke-width="1"/>
+    <text x="16" y="95" class="sans" font-size="12" font-weight="700" fill="#ece6da">Python</text>
+    <text x="224" y="95" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">95%</text>
+    <text x="16" y="109" class="mono" font-size="9.2" fill="#8d8693">core / ia / backend</text>
+    <rect x="16" y="116" width="208" height="5" fill="#26232e"/>
+    <rect x="16" y="116" width="198" height="5" fill="#ff5c8a"/>
+    <text x="16" y="145" class="sans" font-size="12" font-weight="700" fill="#ece6da">SciKit-Learn</text>
+    <text x="224" y="145" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">90%</text>
+    <text x="16" y="159" class="mono" font-size="9.2" fill="#8d8693">ml clásico / predicción</text>
+    <rect x="16" y="166" width="208" height="5" fill="#26232e"/>
+    <rect x="16" y="166" width="187" height="5" fill="#5fd4c4"/>
+    <text x="16" y="195" class="sans" font-size="12" font-weight="700" fill="#ece6da">Pandas &amp; NumPy</text>
+    <text x="224" y="195" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">92%</text>
+    <text x="16" y="209" class="mono" font-size="9.2" fill="#8d8693">análisis / cálculo matricial</text>
+    <rect x="16" y="216" width="208" height="5" fill="#26232e"/>
+    <rect x="16" y="216" width="191" height="5" fill="#ff5c8a"/>
+    <text x="16" y="245" class="sans" font-size="12" font-weight="700" fill="#ece6da">TensorFlow</text>
+    <text x="224" y="245" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">88%</text>
+    <text x="16" y="259" class="mono" font-size="9.2" fill="#8d8693">deep learning / redes</text>
+    <rect x="16" y="266" width="208" height="5" fill="#26232e"/>
+    <rect x="16" y="266" width="183" height="5" fill="#ff5c8a"/>
+    <text x="16" y="295" class="sans" font-size="12" font-weight="700" fill="#ece6da">RAG &amp; Embeddings</text>
+    <text x="224" y="295" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">90%</text>
+    <text x="16" y="309" class="mono" font-size="9.2" fill="#8d8693">recuperación semántica</text>
+    <rect x="16" y="316" width="208" height="5" fill="#26232e"/>
+    <rect x="16" y="316" width="187" height="5" fill="#5fd4c4"/>
+  <line x1="240" y1="40" x2="240" y2="340" stroke="#34303a" stroke-width="1"/>
+  <rect x="241" y="40.5" width="238" height="34" fill="#1b1920"/>
+  <rect x="256" y="54" width="6" height="6" fill="#5fd4c4"/>
+  <text x="268" y="61" class="mono" font-size="10.5" font-weight="800" letter-spacing="1.0" fill="#ece6da">LENGUAJES &amp; WEB</text>
+  <text x="464" y="61" text-anchor="end" class="mono" font-size="9.5" fill="#8d8693">02</text>
+  <line x1="240" y1="74" x2="480" y2="74" stroke="#34303a" stroke-width="1"/>
+    <text x="256" y="95" class="sans" font-size="12" font-weight="700" fill="#ece6da">TypeScript</text>
+    <text x="464" y="95" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">92%</text>
+    <text x="256" y="109" class="mono" font-size="9.2" fill="#8d8693">tipado estricto / fullstack</text>
+    <rect x="256" y="116" width="208" height="5" fill="#26232e"/>
+    <rect x="256" y="116" width="191" height="5" fill="#5fd4c4"/>
+    <text x="256" y="145" class="sans" font-size="12" font-weight="700" fill="#ece6da">JavaScript (ESNext)</text>
+    <text x="464" y="145" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#a45cff">92%</text>
+    <text x="256" y="159" class="mono" font-size="9.2" fill="#8d8693">web / node runtime</text>
+    <rect x="256" y="166" width="208" height="5" fill="#26232e"/>
+    <rect x="256" y="166" width="191" height="5" fill="#a45cff"/>
+    <text x="256" y="195" class="sans" font-size="12" font-weight="700" fill="#ece6da">C++</text>
+    <text x="464" y="195" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">85%</text>
+    <text x="256" y="209" class="mono" font-size="9.2" fill="#8d8693">sistemas / alto rendimiento</text>
+    <rect x="256" y="216" width="208" height="5" fill="#26232e"/>
+    <rect x="256" y="216" width="177" height="5" fill="#5fd4c4"/>
+    <text x="256" y="245" class="sans" font-size="12" font-weight="700" fill="#ece6da">React &amp; Next.js</text>
+    <text x="464" y="245" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">92%</text>
+    <text x="256" y="259" class="mono" font-size="9.2" fill="#8d8693">ui declarativa &amp; ssr</text>
+    <rect x="256" y="266" width="208" height="5" fill="#26232e"/>
+    <rect x="256" y="266" width="191" height="5" fill="#5fd4c4"/>
+    <text x="256" y="295" class="sans" font-size="12" font-weight="700" fill="#ece6da">Vite &amp; CSS</text>
+    <text x="464" y="295" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">92%</text>
+    <text x="256" y="309" class="mono" font-size="9.2" fill="#8d8693">bundling / diseño web</text>
+    <rect x="256" y="316" width="208" height="5" fill="#26232e"/>
+    <rect x="256" y="316" width="191" height="5" fill="#ff5c8a"/>
+  <line x1="480" y1="40" x2="480" y2="340" stroke="#34303a" stroke-width="1"/>
+  <rect x="481" y="40.5" width="238" height="34" fill="#1b1920"/>
+  <rect x="496" y="54" width="6" height="6" fill="#ffb347"/>
+  <text x="508" y="61" class="mono" font-size="10.5" font-weight="800" letter-spacing="1.0" fill="#ece6da">DEVOPS &amp; CLOUD</text>
+  <text x="704" y="61" text-anchor="end" class="mono" font-size="9.5" fill="#8d8693">03</text>
+  <line x1="480" y1="74" x2="720" y2="74" stroke="#34303a" stroke-width="1"/>
+    <text x="496" y="95" class="sans" font-size="12" font-weight="700" fill="#ece6da">Docker &amp; Compose</text>
+    <text x="704" y="95" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">94%</text>
+    <text x="496" y="109" class="mono" font-size="9.2" fill="#8d8693">aislamiento / contenedores</text>
+    <rect x="496" y="116" width="208" height="5" fill="#26232e"/>
+    <rect x="496" y="116" width="196" height="5" fill="#ff5c8a"/>
+    <text x="496" y="145" class="sans" font-size="12" font-weight="700" fill="#ece6da">Kubernetes &amp; ArgoCD</text>
+    <text x="704" y="145" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">85%</text>
+    <text x="496" y="159" class="mono" font-size="9.2" fill="#8d8693">orquestación / gitops</text>
+    <rect x="496" y="166" width="208" height="5" fill="#26232e"/>
+    <rect x="496" y="166" width="177" height="5" fill="#5fd4c4"/>
+    <text x="496" y="195" class="sans" font-size="12" font-weight="700" fill="#ece6da">GitHub Actions CI/CD</text>
+    <text x="704" y="195" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">92%</text>
+    <text x="496" y="209" class="mono" font-size="9.2" fill="#8d8693">pipelines automatizados</text>
+    <rect x="496" y="216" width="208" height="5" fill="#26232e"/>
+    <rect x="496" y="216" width="191" height="5" fill="#ff5c8a"/>
+  <line x1="720" y1="40" x2="720" y2="340" stroke="#34303a" stroke-width="1"/>
+  <rect x="721" y="40.5" width="238" height="34" fill="#1b1920"/>
+  <rect x="736" y="54" width="6" height="6" fill="#a45cff"/>
+  <text x="748" y="61" class="mono" font-size="10.5" font-weight="800" letter-spacing="1.0" fill="#ece6da">BASES DE DATOS</text>
+  <text x="944" y="61" text-anchor="end" class="mono" font-size="9.5" fill="#8d8693">04</text>
+  <line x1="720" y1="74" x2="960" y2="74" stroke="#34303a" stroke-width="1"/>
+    <text x="736" y="95" class="sans" font-size="12" font-weight="700" fill="#ece6da">SQL Avanzado</text>
+    <text x="944" y="95" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">90%</text>
+    <text x="736" y="109" class="mono" font-size="9.2" fill="#8d8693">modelado / consultas</text>
+    <rect x="736" y="116" width="208" height="5" fill="#26232e"/>
+    <rect x="736" y="116" width="187" height="5" fill="#5fd4c4"/>
+    <text x="736" y="145" class="sans" font-size="12" font-weight="700" fill="#ece6da">PostgreSQL &amp; MySQL</text>
+    <text x="944" y="145" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#5fd4c4">90%</text>
+    <text x="736" y="159" class="mono" font-size="9.2" fill="#8d8693">relacional / transaccional</text>
+    <rect x="736" y="166" width="208" height="5" fill="#26232e"/>
+    <rect x="736" y="166" width="187" height="5" fill="#5fd4c4"/>
+    <text x="736" y="195" class="sans" font-size="12" font-weight="700" fill="#ece6da">Cloudflare D1 &amp; R2</text>
+    <text x="944" y="195" text-anchor="end" class="mono" font-size="10" font-weight="700" fill="#ff5c8a">90%</text>
+    <text x="736" y="209" class="mono" font-size="9.2" fill="#8d8693">edge computing distribuido</text>
+    <rect x="736" y="216" width="208" height="5" fill="#26232e"/>
+    <rect x="736" y="216" width="187" height="5" fill="#ff5c8a"/>
+</svg>

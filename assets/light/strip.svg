@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="44" viewBox="0 0 960 44" role="img" aria-label="@Xraight telemetry strip">
+  <title>@Xraight telemetry strip</title>
+  <desc>Status strip showing handle @Xraight, Monterrey time 2026-12-05 13:00 UTC-6, and availability MEDIO TIEMPO.</desc>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes pulseSquare {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+    .pulse-dot {
+      animation: pulseSquare 1.8s steps(2, end) infinite;
+    }
+  </style>
+  <!-- Outer frame -->
+  <rect x="0.5" y="0.5" width="959" height="43" fill="#f6f1eb" stroke="#d6ccd8" stroke-width="1"/>
+  <!-- Top neon accent hairline -->
+  <rect x="0" y="0" width="960" height="2" fill="#c81e5a"/>
+
+  <!-- Left segment: pulsing neon square + handle -->
+  <rect class="pulse-dot" x="18" y="17" width="10" height="10" fill="#c81e5a"/>
+  <rect x="18" y="17" width="10" height="10" fill="none" stroke="#c81e5a" stroke-width="1" opacity="0.45"/>
+  <text x="38" y="26" class="mono" font-size="12" font-weight="700" letter-spacing="1.4" fill="#1a1719">@XRAIGHT</text>
+
+  <!-- Vertical hairline dividers -->
+  <line x1="156" y1="0" x2="156" y2="44" stroke="#d6ccd8" stroke-width="1"/>
+  <text x="172" y="26" class="mono" font-size="10.5" letter-spacing="1.2" fill="#5c5563">SYS //</text>
+  <text x="220" y="26" class="mono" font-size="10.5" font-weight="600" letter-spacing="1.1" fill="#0f766e">ONLINE</text>
+
+  <line x1="290" y1="0" x2="290" y2="44" stroke="#d6ccd8" stroke-width="1"/>
+  <text x="308" y="26" class="mono" font-size="10.5" letter-spacing="1.0" fill="#5c5563">MTY · UTC-6</text>
+  <text x="410" y="26" class="mono" font-size="10.5" letter-spacing="0.8" fill="#35303b">2026-12-05 13:00 UTC-6</text>
+
+  <line x1="650" y1="0" x2="650" y2="44" stroke="#d6ccd8" stroke-width="1"/>
+  <text x="668" y="26" class="mono" font-size="10" letter-spacing="1.1" fill="#5c5563">STATUS</text>
+  <rect x="724" y="12" width="218" height="20" fill="#ebe3d9" stroke="#c96a00" stroke-width="1"/>
+  <rect x="732" y="19" width="6" height="6" fill="#c96a00"/>
+  <text x="746" y="25.5" class="mono" font-size="10" font-weight="700" letter-spacing="1.0" fill="#c96a00">MEDIO TIEMPO</text>
+</svg>

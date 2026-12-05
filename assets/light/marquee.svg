@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="40" viewBox="0 0 960 40" role="img" aria-label="Skills and highlights ticker">
+  <title>Skills and highlights ticker</title>
+  <desc>INTELIGENCIA ARTIFICIAL · RAG · CI/CD &amp; DEVOPS · MODELOS PREDICTIVOS · GANADOR HACKMTY 2026 · KUBERNETES · FIME UANL · IEEE CS</desc>
+  <defs>
+    <clipPath id="marqueeClip">
+      <rect x="1" y="1" width="958" height="38"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: 'JetBrains Mono', 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; }
+    @keyframes tickerScroll {
+      0% { transform: translateX(0px); }
+      100% { transform: translateX(-1193px); }
+    }
+    .ticker-track {
+      animation: tickerScroll 26s linear infinite;
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="959" height="39" fill="#efe8df" stroke="#d6ccd8" stroke-width="1"/>
+  <g clip-path="url(#marqueeClip)">
+    <g class="ticker-track">
+      <text x="16" y="24.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#1a1719">INTELIGENCIA ARTIFICIAL   ✦   RAG   ✦   CI/CD &amp; DEVOPS   ✦   MODELOS PREDICTIVOS   ✦   GANADOR HACKMTY 2026   ✦   KUBERNETES   ✦   FIME UANL · IEEE CS   ✦   </text>
+      <text x="1209" y="24.5" class="mono" font-size="11.5" font-weight="700" letter-spacing="1.4" fill="#1a1719">INTELIGENCIA ARTIFICIAL   ✦   RAG   ✦   CI/CD &amp; DEVOPS   ✦   MODELOS PREDICTIVOS   ✦   GANADOR HACKMTY 2026   ✦   KUBERNETES   ✦   FIME UANL · IEEE CS   ✦   </text>
+    </g>
+  </g>
+  <!-- Edge brutalist framing tabs -->
+  <rect x="0.5" y="0.5" width="8" height="39" fill="#c81e5a"/>
+  <rect x="951.5" y="0.5" width="8" height="39" fill="#0f766e"/>
+</svg>
